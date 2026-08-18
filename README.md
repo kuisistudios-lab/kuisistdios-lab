@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/kuisi-mascot.svg" width="120" alt="Kuisi" />
+<img src="./img.jpeg" width="120" alt="Kuisi" />
 
 # KUISI STUDIOS
 
